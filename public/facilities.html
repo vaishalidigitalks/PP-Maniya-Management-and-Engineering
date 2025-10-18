@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>About - Mentor Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Mentor
+  * Template URL: https://bootstrapmade.com/mentor-free-education-bootstrap-theme/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+<style>
+    .facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.facility-card {
+  background: #fff;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: 0.3s;
+}
+.facility-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+.facility-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.facility-card h3 {
+  margin: 1rem;
+  color: var(--primary-color);
+  font-size: 1.1rem;
+}
+.facility-card p {
+  margin: 0 1rem 1.5rem;
+  color: var(--text-muted);
+}
+</style>
+
+<body class="about-page">
+
+ <header id="header" class="header d-flex align-items-center sticky-top">
+  <div class="container-fluid position-relative d-flex align-items-center" style="width:87%">
+
+      <a href="index.html" class="logo d-flex align-items-center justify-content-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <p class="sitename d-flex justify-content-center" style="line-height:28px; font-size:32px;"><strong>PP Maniya Engineering </br> & Management College</strong></p>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home<br></a></li>
+          <li><a href="about.html">About</a></li>
+          <!-- <li><a href="courses.html">Courses</a></li> -->
+          <li><a href="academic.html">Academic</a></li>
+          
+          <li><a href="admission.html">Admissions</a></li>
+          <li><a href="research-and-placement.html">Research & Placement</a></li>
+          <li><a href="campus-life.html">Campus Life</a></li>
+          <li><a href="facilities.html"> Facilities</a></li>
+          <li><a href="events.html">News & Events</a></li>
+
+          <li class="dropdown"><a href="#"><span>Departments</span> <i
+                class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Mechanical Engineering</a></li>
+              <li><a href="#">Civil Engineering</a></li>
+              <li><a href="#">Electrical Engineering</a></li>
+              <li><a href="#"> Computer Engineering</a></li>
+              <li><a href="#"> Electronics & Communication Engineering</a></li>
+              <li><a href="#"> Information Technology</a></li>
+              <li><a href="#"> Automobile Engineering</a></li>
+              <li><a href="#"> Business Administration (BBA)</a></li>
+              <li><a href="#"> Computer Applications (BCA)</a></li>
+              <li><a href="#"> Management Studies (MBA)</a></li>
+              <li><a href="#">  Applied Sciences & Humanities</a></li>
+
+            </ul>
+          </li>
+           <li><a href="contact.html">Contact</a></li>
+
+
+          <!-- <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li> -->
+       
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="courses.html">Apply Now </a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1>Facilities<br></h1>
+              <p class="mb-0">Industry-aligned undergraduate and postgraduate programs in engineering and management
+                with modern labs, campus housing, and placement support.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Facilities<br></li>
+          </ol>
+        </div>
+      </nav>
+    </div><!-- End Page Title -->
+
+    <!-- About Us Section -->
+     <!-- ======= Key Infrastructure ======= -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title text-center">Key Infrastructure</h2>
+
+      <div class="facilities-grid">
+        <div class="facility-card">
+         
+         <img src="assets/img/imgi_60_spacious-area-group-young-people-casual-clothes-working-modern-office_146671-16510.jpg" alt="Engineering Lab">
+          <h3>Smart Classrooms</h3>
+          <p>Modern classrooms with interactive digital boards for immersive learning.</p>
+        </div>
+
+        <div class="facility-card">
+          <img src="assets/img/imgi_59_.jpg" alt="Engineering Lab">
+          <h3>Engineering Laboratories</h3>
+          <p>State-of-the-art labs equipped for hands-on technical training.</p>
+        </div>
+
+        <div class="facility-card">
+             <img src="assets/img/imgi_61_cafe-frankfurt-germany_1268-20912.jpg" alt="Engineering Lab">
+          <h3>Central Library</h3>
+          <p>Access to e-journals, digital archives, and a vast collection of books.</p>
+        </div>
+
+        <div class="facility-card">
+          <img src="https://img.freepik.com/free-photo/wireless-internet-connection-concept_23-2149075790.jpg" alt="Wi-Fi Campus">
+          <h3>High-Speed Wi-Fi Campus</h3>
+          <p>Seamless connectivity across the entire campus for students and staff.</p>
+        </div>
+
+        <div class="facility-card">
+          <img src="assets/img/imgi_9_meeting-room-with-beige-chairs-projector-public-speaking-talking-audience-master-class_463270-1862.jpg" alt="Engineering Lab">
+          <h3>Auditorium & Seminar Halls</h3>
+          <p>Spacious, fully equipped halls for events, workshops, and conferences.</p>
+        </div>
+
+        <div class="facility-card">
+         <img src="assets/img/imgi_9_cheap-inn-affordable-guesthouse-college-dormitory-motel-check-hostel-services-lower-priced-accommodation-best-hostel-facilities-concept_335657-694.jpg" alt="Engineering Lab">
+          <h3>Hostel Accommodation</h3>
+          <p>Comfortable and secure hostel facilities for both boys and girls.</p>
+        </div>
+
+        <div class="facility-card">
+        <img src="assets/img/imgi_4_interior-scene-restaurant-flat-design_23-2147664650.jpg" alt="Engineering Lab">
+          <h3>Cafeteria & Dining Hall</h3>
+          <p>Nutritious meals served in a clean, lively environment.</p>
+        </div>
+
+        <div class="facility-card">
+          <img src="assets/img/imgi_9_meeting-room-with-beige-chairs-projector-public-speaking-talking-audience-master-class_463270-1862.jpg" alt="Engineering Lab">
+          <h3>Transport & Security</h3>
+          <p>Safe and reliable transport with round-the-clock security services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Support Services ======= -->
+  <section class="section bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Support Services</h2>
+
+      <div class="facilities-grid">
+        <div class="facility-card">
+        <img src="assets/img/imgi_31_side-view-security-guards-specialist_23-2148404035.jpg" alt="Engineering Lab">
+          <h3>24/7 Campus Security</h3>
+          <p>Comprehensive surveillance and security staff ensuring campus safety.</p>
+        </div>
+
+        <div class="facility-card">
+          <img src="https://img.freepik.com/free-photo/it-support-center_23-2150375251.jpg" alt="IT Support">
+          <h3>IT Support Helpdesk</h3>
+          <p>Dedicated support team to resolve any technical issues swiftly.</p>
+        </div>
+
+        <div class="facility-card">
+          <img src="https://img.freepik.com/free-photo/counseling-session_23-2150375289.jpg" alt="Counseling">
+          <h3>Student Counseling Cell</h3>
+          <p>Guidance and support for personal and academic challenges.</p>
+        </div>
+
+        <div class="facility-card">
+          <img src="https://img.freepik.com/free-photo/healthcare-center_23-2150375301.jpg" alt="Health Center">
+          <h3>Health & Wellness Center</h3>
+          <p>On-campus medical facilities with professional health services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+
+    <!-- Testimonials Section -->
+
+    </section><!-- /Testimonials Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+           <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">PP Maniya Engineering & Management College</span>
+          </a>
+           <div class="footer-contact pt-3">
+            <p>Nr. Mamata Park Society-1, Opp. Dharuka College, Kapodra,</p>
+            <p>Varachha Main Road, Surat - 395006</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>0261-3503500, +91-9687103500</span></p>
+            <p><strong>Email:</strong> <span>info@ppmaniyahospital.com
+              </span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Product Management</a></li>
+            <li><a href="#">Marketing</a></li>
+            <li><a href="#">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Our Newsletter</h4>
+          <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+          <form action="forms/newsletter.php" method="post" class="php-email-form">
+            <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+            <div class="loading">Loading</div>
+            <div class="error-message"></div>
+            <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+     <div class="container copyright text-center mt-4">
+            <p class="" style="color:#810F24">© <span>Copyright</span> 2025 PP Maniya Engineering & Management College.
+                All
+                rights reserved.</p>
+
+        </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
